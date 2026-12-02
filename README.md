@@ -1,7 +1,7 @@
 # ✍️ 손글씨 숫자 실험실 (Handwritten Digits)
 
 마우스로 숫자를 그리면, **딥러닝**으로 학습한 신경망이 알아맞혀요.
-PyTorch로 만든 **CNN(합성곱 신경망)**이 손글씨 숫자 사진 6만 장(MNIST)을 보고 스스로 배워요.
+PyTorch로 만든 **CNN**(합성곱 신경망)이 손글씨 숫자 사진 6만 장(MNIST)을 보고 스스로 배워요.
 [neural-basics](https://github.com/minchaeinae/neural-basics)(numpy로 만든 신경망 기초)의 다음 단계예요.
 
 ![숫자 2를 그리자 CNN이 100% 확신으로 맞히고, 1층 필터 16개가 찾은 곳을 보여 주는 화면](screenshots/1_cnn_draw_2.png)
